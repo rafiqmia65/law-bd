@@ -1,11 +1,69 @@
-import React from 'react';
+import React from "react";
+import { NavLink } from "react-router";
+import { FaFacebook, FaTwitter, FaLinkedin, FaYoutube } from "react-icons/fa";
+import logo from "../assets/footerLogo.png"
 
 const Footer = () => {
-    return (
-        <div>
-            <h2>footer</h2>
+  return (
+    <div className="bg-[#0F0F0F] py-10">
+      <div className="container mx-auto px-3 lg:px-0">
+        <div className="flex gap-2 justify-center items-center">
+          <img src={logo} alt="Logo" className="w-35" />
         </div>
-    );
+        <ul className="flex justify-center items-center gap-5 text-white mt-5">
+          <li>
+            <NavLink
+              to={"/"}
+              className={({ isActive }) => (isActive ? "underline" : "")}
+            >
+              Home
+            </NavLink>
+          </li>
+          <li>
+            <NavLink
+              to={"/my-booking"}
+              className={({ isActive }) => (isActive ? "underline" : "")}
+            >
+              My-Booking
+            </NavLink>
+          </li>
+          <li>
+            <NavLink
+              to={"/blogs"}
+              className={({ isActive }) => (isActive ? "underline" : "")}
+            >
+              Blogs
+            </NavLink>
+          </li>
+          <li>
+            <NavLink
+              to={"/contact-us"}
+              className={({ isActive }) => (isActive ? "underline" : "")}
+            >
+              Contact US
+            </NavLink>
+          </li>
+        </ul>
+        <hr className="border-t border-dotted border-gray-500 mt-5" />
+        <div className="mt-5">
+          <ul className="flex gap-5 justify-center items-center">
+            <li className="text-white cursor-pointer">
+              <FaFacebook size={25} />
+            </li>
+            <li className="text-white cursor-pointer">
+              <FaTwitter size={25} />
+            </li>
+            <li className="text-white cursor-pointer">
+              <FaLinkedin size={25} />
+            </li>
+            <li className="text-white cursor-pointer">
+              <FaYoutube size={25} />
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  );
 };
 
 export default Footer;

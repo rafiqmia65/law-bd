@@ -9,7 +9,7 @@ const Roots = () => {
       <header>
         <Navbar></Navbar>
       </header>
-      <div>
+      <div className="min-h-[calc(100vh-290px)]">
         <Outlet></Outlet>
       </div>
       <footer>

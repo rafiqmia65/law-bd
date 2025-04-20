@@ -1,41 +1,38 @@
 import React from "react";
 import { NavLink } from "react-router";
+import Logo from "../assets/LawLogo.png"
 
 const Navbar = () => {
   const links = (
     <>
       <li className="font-bold">
-        <NavLink to={"/"}
-          className={({ isActive, isPending }) =>
-            isPending ? "pending" : isActive ? "active" : ""
-          }
+        <NavLink
+          to={"/"}
+          className={({ isActive }) => (isActive ? "underline " : "")}
         >
           Home
         </NavLink>
       </li>
       <li className="font-bold">
-        <NavLink to={"/my-booking"}
-          className={({ isActive, isPending }) =>
-            isPending ? "pending" : isActive ? "active" : ""
-          }
+        <NavLink
+          to={"/my-booking"}
+          className={({ isActive }) => (isActive ? "underline" : "")}
         >
           My-Booking
         </NavLink>
       </li>
       <li className="font-bold">
-        <NavLink to={"/blogs"}
-          className={({ isActive, isPending }) =>
-            isPending ? "pending" : isActive ? "active" : ""
-          }
+        <NavLink
+          to={"/blogs"}
+          className={({ isActive }) => (isActive ? "underline" : "")}
         >
           Blogs
         </NavLink>
       </li>
       <li className="font-bold">
-        <NavLink to={"contact-us"}
-          className={({ isActive, isPending }) =>
-            isPending ? "pending" : isActive ? "active" : ""
-          }
+        <NavLink
+          to={"contact-us"}
+          className={({ isActive }) => (isActive ? "underline" : "")}
         >
           Contact US
         </NavLink>
@@ -44,7 +41,7 @@ const Navbar = () => {
   );
 
   return (
-    <div className="navbar bg-base-100 shadow-sm">
+    <div className="navbar p-0 bg-base-100 shadow-sm">
       <div className="container px-3 mx-auto lg:px-0 flex justify-between items-center">
         <div className="navbar-start">
           <div className="dropdown">
@@ -74,7 +71,7 @@ const Navbar = () => {
           </div>
           <button className="flex gap-2 items-center cursor-pointer">
             <img
-              src="../../src/assets/logo.png"
+              src={Logo}
               className="w-8"
               alt="Law.BD Logo"
             />
