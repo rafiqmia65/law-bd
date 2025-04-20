@@ -1,6 +1,48 @@
 import React from "react";
+import { NavLink } from "react-router";
 
 const Navbar = () => {
+  const links = (
+    <>
+      <li className="font-bold">
+        <NavLink to={"/"}
+          className={({ isActive, isPending }) =>
+            isPending ? "pending" : isActive ? "active" : ""
+          }
+        >
+          Home
+        </NavLink>
+      </li>
+      <li className="font-bold">
+        <NavLink to={"/my-booking"}
+          className={({ isActive, isPending }) =>
+            isPending ? "pending" : isActive ? "active" : ""
+          }
+        >
+          My-Booking
+        </NavLink>
+      </li>
+      <li className="font-bold">
+        <NavLink to={"/blogs"}
+          className={({ isActive, isPending }) =>
+            isPending ? "pending" : isActive ? "active" : ""
+          }
+        >
+          Blogs
+        </NavLink>
+      </li>
+      <li className="font-bold">
+        <NavLink to={"contact-us"}
+          className={({ isActive, isPending }) =>
+            isPending ? "pending" : isActive ? "active" : ""
+          }
+        >
+          Contact US
+        </NavLink>
+      </li>
+    </>
+  );
+
   return (
     <div className="navbar bg-base-100 shadow-sm">
       <div className="container px-3 mx-auto lg:px-0 flex justify-between items-center">
@@ -25,54 +67,27 @@ const Navbar = () => {
             </div>
             <ul
               tabIndex={0}
-              className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
+              className="navbar-UL menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
             >
-              <li>
-                <a>Item 1</a>
-              </li>
-              <li>
-                <a>Parent</a>
-                <ul className="p-2">
-                  <li>
-                    <a>Submenu 1</a>
-                  </li>
-                  <li>
-                    <a>Submenu 2</a>
-                  </li>
-                </ul>
-              </li>
-              <li>
-                <a>Item 3</a>
-              </li>
+              {links}
             </ul>
           </div>
-          <a className="btn btn-ghost text-xl">daisyUI</a>
+          <button className="flex gap-2 items-center cursor-pointer">
+            <img
+              src="../../src/assets/logo.png"
+              className="w-8"
+              alt="Law.BD Logo"
+            />
+            <h3 className="font-semibold text-xl text-[#0F0F0F]">Law.BD</h3>
+          </button>
         </div>
         <div className="navbar-center hidden lg:flex">
-          <ul className="menu menu-horizontal px-1">
-            <li>
-              <a>Item 1</a>
-            </li>
-            <li>
-              <details>
-                <summary>Parent</summary>
-                <ul className="p-2">
-                  <li>
-                    <a>Submenu 1</a>
-                  </li>
-                  <li>
-                    <a>Submenu 2</a>
-                  </li>
-                </ul>
-              </details>
-            </li>
-            <li>
-              <a>Item 3</a>
-            </li>
-          </ul>
+          <ul className="navbar-UL menu menu-horizontal px-1">{links}</ul>
         </div>
         <div className="navbar-end">
-          <a className="btn">Button</a>
+          <button className="px-4 py-2 rounded-full bg-[#0EA106] text-white font-medium cursor-pointer hover:text-[#0EA106] hover:bg-white border border-[#0EA106]">
+            Contact Now
+          </button>
         </div>
       </div>
     </div>
