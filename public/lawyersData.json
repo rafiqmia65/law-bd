@@ -1,0 +1,123 @@
+[
+    {
+      "id": 1,
+      "name": "Barrister Rafiq Mia",
+      "years_experience": 14,
+      "license_no": "BBA-202311",
+      "expertise": "Criminal Law",
+      "availability": ["Sunday", "Wednesday"],
+      "consultation_fee_tk": 1500,
+      "photo_url": "https://i.ibb.co.com/fGk4dqmH/395580310-2062204887467883-7555962316820086591-n.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Advocate Abtahi Adel",
+      "years_experience": 10,
+      "license_no": "BBA-202298",
+      "expertise": "Family Law",
+      "availability": ["Monday", "Thursday"],
+      "consultation_fee_tk": 1200,
+      "photo_url": "https://i.ibb.co.com/FkMCZ1Qr/ifaz.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Barrister Soyaib Muhammad Shohag",
+      "years_experience": 8,
+      "license_no": "BBA-202187",
+      "expertise": "Corporate Law",
+      "availability": ["Tuesday", "Friday"],
+      "consultation_fee_tk": 1800,
+      "photo_url": "https://i.ibb.co.com/XrQb8RQj/shohag.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Advocate Taslim Hossain",
+      "years_experience": 6,
+      "license_no": "BBA-202144",
+      "expertise": "Immigration Law",
+      "availability": ["Wednesday", "Saturday"],
+      "consultation_fee_tk": 1100,
+      "photo_url": "https://i.ibb.co.com/Pzj82RDX/taslim.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Barrister Ridoy Sheikh",
+      "years_experience": 12,
+      "license_no": "BBA-202077",
+      "expertise": "Civil Litigation",
+      "availability": ["Sunday", "Tuesday"],
+      "consultation_fee_tk": 1600,
+      "photo_url": "https://i.ibb.co.com/KjDMmS8S/ridoy.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Advocate Rubel Hasan Anik",
+      "years_experience": 9,
+      "license_no": "BBA-202065",
+      "expertise": "Tax Law",
+      "availability": ["Monday", "Friday"],
+      "consultation_fee_tk": 1000,
+      "photo_url": "https://i.ibb.co.com/LX3wcs8z/rubel.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Barrister Sheikh Roshid",
+      "years_experience": 15,
+      "license_no": "BBA-202055",
+      "expertise": "Land Law",
+      "availability": ["Thursday", "Saturday"],
+      "consultation_fee_tk": 1700,
+      "photo_url": "https://i.ibb.co.com/XZmZfBgX/roshid.jpg"
+    },
+    {
+      "id": 8,
+      "name": "Advocate Sonet Khan",
+      "years_experience": 7,
+      "license_no": "BBA-202032",
+      "expertise": "Labor Law",
+      "availability": ["Tuesday", "Friday"],
+      "consultation_fee_tk": 950,
+      "photo_url": "https://i.ibb.co.com/MDGnkzmQ/sonet.jpg"
+    },
+    {
+      "id": 9,
+      "name": "Barrister MRS Rabby",
+      "years_experience": 13,
+      "license_no": "BBA-202022",
+      "expertise": "International Law",
+      "availability": ["Wednesday", "Sunday"],
+      "consultation_fee_tk": 2000,
+      "photo_url": "https://i.ibb.co.com/VpWMyyYL/rabby.jpg"
+    },
+    {
+      "id": 10,
+      "name": "Advocate Mehedi Hasan",
+      "years_experience": 11,
+      "license_no": "BBA-202011",
+      "expertise": "Intellectual Property",
+      "availability": ["Monday", "Thursday"],
+      "consultation_fee_tk": 1300,
+      "photo_url": "https://i.ibb.co.com/qLvP1NJ4/mehedi-hasan.jpg"
+    },
+    {
+      "id": 11,
+      "name": "Barrister Rafiul Islam ",
+      "years_experience": 16,
+      "license_no": "BBA-202001",
+      "expertise": "Commercial Law",
+      "availability": ["Tuesday", "Saturday"],
+      "consultation_fee_tk": 1900,
+      "photo_url": "https://i.ibb.co.com/4gX3fXBg/akm-rafiul.jpg"
+    },
+    {
+      "id": 12,
+      "name": "Advocate Noyon Islam",
+      "years_experience": 5,
+      "license_no": "BBA-201999",
+      "expertise": "Human Rights Law",
+      "availability": ["Thursday", "Sunday"],
+      "consultation_fee_tk": 1000,
+      "photo_url": "https://i.ibb.co.com/BDtpK87/noyon.jpg"
+    }
+  ]
+  

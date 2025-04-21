@@ -5,7 +5,7 @@ import logo from "../assets/footerLogo.png"
 
 const Footer = () => {
   return (
-    <div className="bg-[#0F0F0F] py-10">
+    <div className="bg-[#0F0F0F] py-10 mt-10">
       <div className="container mx-auto px-3 lg:px-0">
         <div className="flex gap-2 justify-center items-center">
           <img src={logo} alt="Logo" className="w-35" />

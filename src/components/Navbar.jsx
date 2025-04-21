@@ -1,6 +1,6 @@
 import React from "react";
 import { NavLink } from "react-router";
-import Logo from "../assets/LawLogo.png"
+import Logo from "../assets/LawLogo.png";
 
 const Navbar = () => {
   const links = (
