@@ -1,5 +1,5 @@
 import React from "react";
-import { useLoaderData, useParams } from "react-router";
+import { NavLink, useLoaderData, useParams } from "react-router";
 import { FaRegRegistered } from "react-icons/fa";
 import { BiSolidErrorAlt } from "react-icons/bi";
 import { addToStoreDB } from "../Utility/storeData";
@@ -28,7 +28,7 @@ const LawyerDetails = () => {
 
   return (
     <div className="container mx-auto px-3 lg:px-0">
-      <div className="bg-[#14141430] my-5 text-center py-10 rounded-2xl">
+      <div className="bg-[#14141430] px-3 my-5 text-center py-10 rounded-2xl">
         <h2 className="text-3xl font-bold">Lawyer’s Profile Details</h2>
         <p className="mt-5 text-lg max-w-[900px] mx-auto">
           <span className="font-bold">{name}</span>, a Corporate{" "}
@@ -37,7 +37,7 @@ const LawyerDetails = () => {
           over a decade of proven success.
         </p>
       </div>
-      <div className="mt-10 flex gap-10 items-center border p-10 border-[#14141430] rounded-2xl">
+      <div className="mt-10 flex flex-col lg:flex-row gap-10 items-center border p-10 border-[#14141430] rounded-2xl">
         <div>
           <img src={photo_url} alt="Picture" className="rounded-2xl w-80" />
         </div>
@@ -88,12 +88,14 @@ const LawyerDetails = () => {
           Due to high patient volume, we are currently accepting appointments
           for today only. We appreciate your understanding and cooperation.
         </p>
-        <button
-          onClick={() => handleLawyerBooking(id)}
-          className=" px-3 w-full mt-5 py-2 rounded-full font-bold cursor-pointer text-xl text-white bg-[#0EA106]"
-        >
-          Book Appointment Now
-        </button>
+        <NavLink to={"/my-booking"}>
+          <button
+            onClick={() => handleLawyerBooking(id)}
+            className=" px-3 w-full mt-5 py-2 rounded-full font-bold cursor-pointer text-xl text-white bg-[#0EA106]"
+          >
+            Book Appointment Now
+          </button>
+        </NavLink>
       </div>
     </div>
   );

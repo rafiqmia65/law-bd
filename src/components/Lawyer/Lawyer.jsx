@@ -1,5 +1,6 @@
 import React from "react";
 import { NavLink } from "react-router";
+import { FaRegRegistered } from "react-icons/fa";
 
 const Lawyer = ({ lawyer }) => {
   const {
@@ -22,7 +23,7 @@ const Lawyer = ({ lawyer }) => {
         </div>
         <h2 className="text-2xl font-bold mt-5">{name}</h2>
         <h3 className="text-[#0F0F0F60] font-medium text-lg">{expertise}</h3>
-        <p className="text-[#0F0F0F70] text-lg font-medium">License No: {license_no}</p>
+        <p className="text-[#0F0F0F70] flex items-center gap-1 font-medium"><FaRegRegistered /> License No: {license_no}</p>
         <NavLink to={`/lawyer-details/${id}`}>
           <button className="w-full mt-3 border border-[#176AE540] rounded-full text-[#176AE5] font-bold cursor-pointer hover:bg-[#176AE5] hover:text-white py-2">View Details</button>
         </NavLink>

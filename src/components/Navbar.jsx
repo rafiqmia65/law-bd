@@ -45,7 +45,7 @@ const Navbar = () => {
       <div className="container px-3 mx-auto lg:px-0 flex justify-between items-center">
         <div className="navbar-start">
           <div className="dropdown">
-            <div tabIndex={0} role="button" className="btn btn-ghost lg:hidden">
+            <div tabIndex={0} role="button" className="btn mr-3 btn-ghost lg:hidden">
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 className="h-5 w-5"
@@ -72,10 +72,9 @@ const Navbar = () => {
           <button className="flex gap-2 items-center cursor-pointer">
             <img
               src={Logo}
-              className="w-8"
+              className="w-30"
               alt="Law.BD Logo"
             />
-            <h3 className="font-semibold text-xl text-[#0F0F0F]">Law.BD</h3>
           </button>
         </div>
         <div className="navbar-center hidden lg:flex">
