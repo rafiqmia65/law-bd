@@ -1,7 +1,7 @@
 import React from "react";
 import { NavLink } from "react-router";
 import { FaFacebook, FaTwitter, FaLinkedin, FaYoutube } from "react-icons/fa";
-import logo from "../assets/footerLogo.png"
+import logo from "../assets/footerLogo.png";
 
 const Footer = () => {
   return (
@@ -47,17 +47,25 @@ const Footer = () => {
         <hr className="border-t border-dotted border-gray-500 mt-5" />
         <div className="mt-5">
           <ul className="flex gap-5 justify-center items-center">
-            <li className="text-white cursor-pointer">
-              <FaFacebook size={25} />
+            <li className="text-white cursor-pointer hover:text-[#1877F2]">
+              <a href="https://www.facebook.com/rafiqmia65" target="_blank">
+                <FaFacebook size={25} />
+              </a>
             </li>
-            <li className="text-white cursor-pointer">
-              <FaTwitter size={25} />
+            <li className="text-white cursor-pointer hover:text-[#1DA1F2]">
+              <a href="https://x.com/rafiqmia65" target="_blank">
+                <FaTwitter size={25} />
+              </a>
             </li>
-            <li className="text-white cursor-pointer">
-              <FaLinkedin size={25} />
+            <li className="text-white cursor-pointer hover:text-[#0A66C2]">
+              <a href="https://www.linkedin.com/in/rafiqmia65/" target="_blank">
+                <FaLinkedin size={25} />
+              </a>
             </li>
-            <li className="text-white cursor-pointer">
-              <FaYoutube size={25} />
+            <li className="text-white cursor-pointer hover:text-[#FF0000]">
+              <a href="https://www.youtube.com/" target="_blank">
+                <FaYoutube size={25} />
+              </a>
             </li>
           </ul>
         </div>

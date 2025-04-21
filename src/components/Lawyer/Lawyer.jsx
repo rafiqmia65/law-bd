@@ -3,6 +3,7 @@ import { NavLink } from "react-router";
 
 const Lawyer = ({ lawyer }) => {
   const {
+    id,
     name,
     expertise,
     photo_url,
@@ -22,7 +23,7 @@ const Lawyer = ({ lawyer }) => {
         <h2 className="text-2xl font-bold mt-5">{name}</h2>
         <h3 className="text-[#0F0F0F60] font-medium text-lg">{expertise}</h3>
         <p className="text-[#0F0F0F70] text-lg font-medium">License No: {license_no}</p>
-        <NavLink to={"/lawyer-details"}>
+        <NavLink to={`/lawyer-details/${id}`}>
           <button className="w-full mt-3 border border-[#176AE540] rounded-full text-[#176AE5] font-bold cursor-pointer hover:bg-[#176AE5] hover:text-white py-2">View Details</button>
         </NavLink>
       </div>

@@ -4,6 +4,8 @@ import Home from "../pages/Home";
 import MyBooking from "../pages/MyBooking";
 import Blogs from "../pages/Blogs";
 import ErrorPage from "../pages/ErrorPage";
+import LawyerDetails from "../pages/LawyerDetails"
+
 
 
 export const router = createBrowserRouter([
@@ -19,11 +21,17 @@ export const router = createBrowserRouter([
       },
       {
         path: "my-booking",
+        loader:()=>fetch("/lawyersData.json"),
         Component: MyBooking,
       },
       {
         path: "blogs",
         Component: Blogs,
+      },
+      {
+        path: "/lawyer-details/:id",
+        loader:()=>fetch("/lawyersData.json"),
+        Component: LawyerDetails,
       },
     ],
   },
