@@ -45,7 +45,6 @@ const addToStoreDB = (id) => {
 };
 
 const cancelFromStoreDB = (id) => {
-  console.log(id)
   const storedLawyerData = getStoredLawyer();
   const updatedData = storedLawyerData.filter((lawyerId) => lawyerId !== id);
   localStorage.setItem("lawyerList", JSON.stringify(updatedData));

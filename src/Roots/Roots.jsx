@@ -6,7 +6,6 @@ import { Bounce, ToastContainer } from "react-toastify";
 import Spinner from "../components/Spinner/Spinner";
 
 const Roots = () => {
-
   const navigation = useNavigation();
 
   return (

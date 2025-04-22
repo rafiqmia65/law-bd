@@ -20,7 +20,11 @@ const Counter = () => {
       </p>
       <div className="mt-5 grid gap-5 md:grid-cols-2 lg:grid-cols-4">
         <div className="p-10 items-center bg-[#0F0F0F20] text-center lg:text-left rounded-xl">
-          <img src={counter1} alt="Image" className="w-14 h-10 mx-auto lg:mx-0" />
+          <img
+            src={counter1}
+            alt="Image"
+            className="w-14 h-10 mx-auto lg:mx-0"
+          />
           <h3 className="text-4xl mt-2 font-extrabold">
             <CountUp start={0} end={199} /> +
           </h3>

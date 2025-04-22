@@ -12,7 +12,6 @@ const MyBooking = () => {
 
   useEffect(() => {
     const storedLawyerData = getStoredLawyer();
-    // const ConvertedStoredLawyers = storedLawyerData.map((id) => parseInt(id));
     const myLawyerList = data.filter((lawyer) =>
       storedLawyerData.includes(lawyer.id)
     );
