@@ -52,7 +52,7 @@ const LawyerDetails = () => {
               <FaRegRegistered /> License No: <span>{license_no}</span>
             </p>
           </div>
-          <p className="flex gap-5 mt-2 items-center">
+          <p className="flex gap-5 mt-4 items-center">
             <span className="font-medium text-lg">Availability:</span>
             <div className="flex gap-3">
               {availability.map((ava, index) => (
@@ -65,7 +65,7 @@ const LawyerDetails = () => {
               ))}
             </div>
           </p>
-          <p className="font-medium text-lg">
+          <p className="font-medium mt-3 text-lg">
             Consultation Fee:{" "}
             <span className="text-[#0EA106]">{consultation_fee_tk}</span>
           </p>
@@ -75,7 +75,7 @@ const LawyerDetails = () => {
         <h3 className="text-2xl font-bold text-center">Book an Appointment</h3>
         <hr className="border-t border-dotted border-gray-500 mt-5 mb-3" />
         <div className="flex items-center justify-between">
-          <p className="font-medium">Availability</p>{" "}
+          <p className="font-medium">Availability</p>
           <p className="border border-[#0EA10650] bg-[#0EA10630] text-[#0EA106] py-1 px-3 rounded-full">
             Lawyer Available Today
           </p>
