@@ -67,7 +67,7 @@ const LawyerDetails = () => {
             {years_experience} years of Experience
           </p>
           <h3 className="mt-5 font-bold text-4xl">{name}</h3>
-          <div className="flex gap-5 mt-3 text-[#14141480] font-medium text-lg">
+          <div className="flex flex-col lg:flex-row gap-5 mt-3 text-[#14141480] font-medium text-lg">
             <p>{expertise}</p>
             <p className="flex gap-3 items-center">
               <FaRegRegistered /> License No: <span>{license_no}</span>
