@@ -18,7 +18,7 @@ const BookingLawyer = ({ lawyer, onCancel }) => {
       </div>
       <button
         onClick={() => onCancel(lawyer.id)}
-        className="mt-5 w-full py-1 border border-[#FF0000] rounded-full cursor-pointer font-semibold text-[#FF0000]"
+        className="mt-5 w-full py-1 border border-[#FF0000] rounded-full cursor-pointer font-semibold text-[#FF0000] hover:bg-[#FF0000] hover:text-white"
       >
         Cancel Appointment
       </button>

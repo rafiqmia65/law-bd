@@ -1,8 +1,10 @@
 import React from "react";
-import { NavLink, useLoaderData, useParams } from "react-router";
+import { useLoaderData, useParams } from "react-router";
 import { FaRegRegistered } from "react-icons/fa";
 import { BiSolidErrorAlt } from "react-icons/bi";
-import { addToStoreDB } from "../Utility/storeData";
+import { addToStoreDB, getStoredLawyer } from "../Utility/storeData";
+import { useNavigate } from "react-router";
+import { Bounce, toast } from "react-toastify";
 
 const LawyerDetails = () => {
   const { id } = useParams();
@@ -21,8 +23,28 @@ const LawyerDetails = () => {
     photo_url,
   } = lawyerDetails;
 
-  const handleLawyerBooking = (id) => {
-    addToStoreDB(id);
+  const navigate = useNavigate();
+
+  const handleLawyerBooking = (id, name) => {
+    const stored = getStoredLawyer();
+
+    if (stored.includes(id)) {
+      toast.warn(`${name}'s Appointment is Already fixed`, {
+        position: "top-right",
+        autoClose: 3000,
+        hideProgressBar: false,
+        closeOnClick: false,
+        pauseOnHover: true,
+        draggable: true,
+        progress: undefined,
+        theme: "light",
+        transition: Bounce,
+      });
+      return;
+    }
+    addToStoreDB(id, name);
+
+    navigate("/my-booking");
   };
 
   return (
@@ -87,14 +109,12 @@ const LawyerDetails = () => {
           Due to high patient volume, we are currently accepting appointments
           for today only. We appreciate your understanding and cooperation.
         </p>
-        <NavLink to={"/my-booking"}>
-          <button
-            onClick={() => handleLawyerBooking(id)}
-            className=" px-3 w-full mt-5 py-2 rounded-full font-bold cursor-pointer text-xl text-white bg-[#0EA106]"
-          >
-            Book Appointment Now
-          </button>
-        </NavLink>
+        <button
+          onClick={() => handleLawyerBooking(id, name)}
+          className=" px-3 w-full mt-5 py-2 rounded-full font-bold cursor-pointer text-xl text-white bg-[#0EA106] hover:text-[#0EA106] hover:bg-white border border-[#0EA106]"
+        >
+          Book Appointment Now
+        </button>
       </div>
     </div>
   );

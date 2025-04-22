@@ -11,26 +11,18 @@ const getStoredLawyer = () => {
   }
 };
 
-const addToStoreDB = (id) => {
+const addToStoreDB = (id, name) => {
+  
   const storedLawyerData = getStoredLawyer();
 
   if (storedLawyerData.includes(id)) {
-    toast.warn("Lawyer Appointment is Already fixed", {
-      position: "top-right",
-      autoClose: 3000,
-      hideProgressBar: false,
-      closeOnClick: false,
-      pauseOnHover: true,
-      draggable: true,
-      progress: undefined,
-      theme: "light",
-      transition: Bounce,
-    });
+    return;
   } else {
     storedLawyerData.push(id);
     const data = JSON.stringify(storedLawyerData);
     localStorage.setItem("lawyerList", data);
-    toast.success(`Lawyer Appointment is fixed`, {
+
+    toast.success(`${name}'s Appointment is fixed`, {
       position: "top-right",
       autoClose: 3000,
       hideProgressBar: false,
