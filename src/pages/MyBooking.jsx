@@ -31,8 +31,8 @@ const MyBooking = () => {
             <span className="text-amber-500">
               <BiSolidErrorAlt size={100} />
             </span>
-            <h2 className="mt-3 font-bold text-center text-2xl lg:text-4xl text-red-600">
-            No appointment has been made.
+            <h2 className="mt-3 font-bold text-center text-2xl lg:text-4xl text-amber-500">
+            No Appointment has been made.
             </h2>
             <NavLink to={"/"}>
               <button className=" cursor-pointer text-white font-semibold px-7 py-3 mt-5 bg-[#0EA106] border-2 rounded-full border-[#0EA106] hover:text-[#0EA106] hover:bg-white">

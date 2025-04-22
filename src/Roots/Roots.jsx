@@ -1,10 +1,14 @@
 import React from "react";
 import Navbar from "../components/Navbar";
-import { Outlet } from "react-router";
+import { Outlet, useNavigation } from "react-router";
 import Footer from "../components/Footer";
 import { Bounce, ToastContainer } from "react-toastify";
+import Spinner from "../components/Spinner/Spinner";
 
 const Roots = () => {
+
+  const navigation = useNavigation();
+
   return (
     <div>
       <ToastContainer
@@ -24,7 +28,7 @@ const Roots = () => {
         <Navbar></Navbar>
       </header>
       <div className="min-h-[calc(100vh-290px)]">
-        <Outlet></Outlet>
+        {navigation.state === "loading" ? <Spinner /> : <Outlet></Outlet>}
       </div>
       <footer>
         <Footer></Footer>
