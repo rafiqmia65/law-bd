@@ -1,25 +1,6 @@
 import React from "react";
-import { cancelFromStoreDB } from "../../Utility/storeData";
-import { Bounce, toast } from "react-toastify";
 
 const BookingLawyer = ({ lawyer, onCancel }) => {
-  const lawyerAppointment = (id) => {
-    cancelFromStoreDB(id);
-    onCancel(id);
-
-    toast.error("Lawyer Appointment Canceled", {
-      position: "top-right",
-      autoClose: 3000,
-      hideProgressBar: false,
-      closeOnClick: false,
-      pauseOnHover: true,
-      draggable: true,
-      progress: undefined,
-      theme: "light",
-      transition: Bounce,
-    });
-  };
-
   return (
     <div className="border-2 border-[#14141420] rounded-xl p-5">
       <div className="flex justify-between items-center">
@@ -36,7 +17,7 @@ const BookingLawyer = ({ lawyer, onCancel }) => {
         </div>
       </div>
       <button
-        onClick={() => lawyerAppointment(lawyer.id)}
+        onClick={() => onCancel(lawyer.id)}
         className="mt-5 w-full py-1 border border-[#FF0000] rounded-full cursor-pointer font-semibold text-[#FF0000]"
       >
         Cancel Appointment

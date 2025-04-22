@@ -6,11 +6,10 @@ import { addToStoreDB } from "../Utility/storeData";
 
 const LawyerDetails = () => {
   const { id } = useParams();
-  const lawyerId = parseInt(id);
 
   const lawyerData = useLoaderData();
 
-  const lawyerDetails = lawyerData.find((lawyer) => lawyer.id === lawyerId);
+  const lawyerDetails = lawyerData.find((lawyer) => lawyer.id === id);
 
   const {
     name,

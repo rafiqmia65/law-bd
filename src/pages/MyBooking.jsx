@@ -1,8 +1,9 @@
 import React, { useEffect, useState } from "react";
 import { NavLink, useLoaderData } from "react-router";
-import { getStoredLawyer } from "../Utility/storeData";
+import { cancelFromStoreDB, getStoredLawyer } from "../Utility/storeData";
 import BookingLawyer from "../components/BookingLawyer/BookingLawyer";
 import { BiSolidErrorAlt } from "react-icons/bi";
+import { Bounce, toast } from "react-toastify";
 
 const MyBooking = () => {
   const [lawyerList, setLawyerList] = useState([]);
@@ -11,9 +12,9 @@ const MyBooking = () => {
 
   useEffect(() => {
     const storedLawyerData = getStoredLawyer();
-    const ConvertedStoredLawyers = storedLawyerData.map((id) => parseInt(id));
+    // const ConvertedStoredLawyers = storedLawyerData.map((id) => parseInt(id));
     const myLawyerList = data.filter((lawyer) =>
-      ConvertedStoredLawyers.includes(lawyer.id)
+      storedLawyerData.includes(lawyer.id)
     );
     setLawyerList(myLawyerList);
   }, [data]);
@@ -21,6 +22,19 @@ const MyBooking = () => {
   const handleCancel = (id) => {
     const updatedList = lawyerList.filter((lawyer) => lawyer.id !== id);
     setLawyerList(updatedList);
+    cancelFromStoreDB(id);
+
+    toast.error("Lawyer Appointment Canceled", {
+      position: "top-right",
+      autoClose: 3000,
+      hideProgressBar: false,
+      closeOnClick: false,
+      pauseOnHover: true,
+      draggable: true,
+      progress: undefined,
+      theme: "light",
+      transition: Bounce,
+    });
   };
 
   return (
@@ -32,7 +46,7 @@ const MyBooking = () => {
               <BiSolidErrorAlt size={100} />
             </span>
             <h2 className="mt-3 font-bold text-center text-2xl lg:text-4xl text-amber-500">
-            No Appointment has been made.
+              No Appointment has been made.
             </h2>
             <NavLink to={"/"}>
               <button className=" cursor-pointer text-white font-semibold px-7 py-3 mt-5 bg-[#0EA106] border-2 rounded-full border-[#0EA106] hover:text-[#0EA106] hover:bg-white">

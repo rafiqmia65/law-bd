@@ -5,6 +5,7 @@ import MyBooking from "../pages/MyBooking";
 import Blogs from "../pages/Blogs";
 import ErrorPage from "../pages/ErrorPage";
 import LawyerDetails from "../pages/LawyerDetails"
+import LawyerDetailsURLError from "../components/LawyerDetailsURLError/LawyerDetailsURLError";
 
 
 
@@ -31,6 +32,7 @@ export const router = createBrowserRouter([
       },
       {
         path: "/lawyer-details/:id",
+        errorElement: <LawyerDetailsURLError></LawyerDetailsURLError>,
         loader:()=>fetch("/lawyersData.json"),
         Component: LawyerDetails,
       },
