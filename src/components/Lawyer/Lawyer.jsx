@@ -25,7 +25,7 @@ const Lawyer = ({ lawyer }) => {
           <FaRegRegistered /> License No: {license_no}
         </p>
         <NavLink to={`/lawyer-details/${id}`}>
-          <button className="w-full mt-3 border border-[#176AE540] rounded-full text-[#176AE5] font-bold cursor-pointer hover:bg-[#176AE5] hover:text-white py-2">
+          <button className="w-full mt-3 border border-[#176AE540] rounded-full text-[#176AE5] font-bold cursor-pointer hover:bg-[#176AE5] hover:text-white py-2 transition-all">
             View Details
           </button>
         </NavLink>

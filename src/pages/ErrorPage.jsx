@@ -7,7 +7,7 @@ const ErrorPage = () => {
   return (
     <div>
       <Navbar></Navbar>
-      <div className="flex flex-col h-[89vh] justify-center items-center">
+      <div className="flex flex-col h-[80vh] justify-center items-center mt-25">
         <span className="text-amber-500">
           <BiSolidErrorAlt size={100} />
         </span>

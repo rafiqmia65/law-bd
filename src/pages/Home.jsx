@@ -45,7 +45,7 @@ const Home = () => {
       <div className="text-center mt-5">
         <button
           onClick={() => setShowAll((prev) => !prev)}
-          className="rounded-full px-5 border-[#0EA106] border  py-2 bg-[#0EA106] text-white text-lg cursor-pointer font-medium hover:text-[#0EA106] hover:bg-white"
+          className="rounded-full px-5 border-[#0EA106] border  py-2 bg-[#0EA106] text-white text-lg cursor-pointer font-medium hover:text-[#0EA106] hover:bg-white transition-all"
         >
           {showALl ? "Show Less Lawyer" : "Show All Lawyer"}
         </button>
